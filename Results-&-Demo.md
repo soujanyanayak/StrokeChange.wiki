@@ -40,6 +40,12 @@ The operations package  contains an ‘Action’ class that performs the action 
 |:--:|
 |_Figure 3.2: StrokeChange App displays Regression Metrics for the Top Detected Eye and Mouth regions_|
 
+|![image](https://user-images.githubusercontent.com/24238837/236739031-c3acc359-5203-448d-9ccf-6944f02dc452.png)|
+|:--:|
+|_Figure 3.3: User mimicking potentially different levels of severity of facial paralysis, showing StrokeChange results_|
+|_(a) normal_|
+|_(b) creating more severity in eye deformation (c) creating more severity in mouth deformation_|
+
 
 # 4 Demo video
 [https://youtu.be/zEHxhhqwJCg](https://youtu.be/zEHxhhqwJCg)
