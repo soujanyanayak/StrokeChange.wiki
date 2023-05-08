@@ -1,13 +1,13 @@
 # 1 Execution Instructions
-1.1 Github Repository with android application code
+1.1. Github Repository with android application code
 
 |![image](https://user-images.githubusercontent.com/24238837/236734610-a220f5b1-46d1-4315-aaa9-9ee40dbde418.png)|
 |:--:|
 |_Figure 1.1: Github repository_|
 
-1.2 Clone the repository from main branch https://github.com/soujanyanayak/StrokeChange.git
-1.3 Launch the project in Android Studio from  StrokeChange/application/StrokeChange, which consists of build.gradle file.
-1.4 Connect android phone and execute on the android device.
+1.2. Clone the repository from main branch https://github.com/soujanyanayak/StrokeChange.git
+1.3. Launch the project in Android Studio from  StrokeChange/application/StrokeChange, which consists of build.gradle file.
+1.4. Connect android phone and execute on the android device.
 
 # 2 Code Description
 The StrokeChange project has been organized into multiple packages- objectdetection, regression, database and operations.
