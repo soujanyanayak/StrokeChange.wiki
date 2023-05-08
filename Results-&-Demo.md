@@ -35,6 +35,7 @@ The operations package  contains an ‘Action’ class that performs the action 
 |_Figure 3.1: Home Screen_|
 
 3. After capturing the image, the app displays the severity for Eye and Mouth as shown in figure 3.2.
+
 |![image](https://user-images.githubusercontent.com/24238837/236738583-18af7a6d-b2b1-4cef-a4e4-2f8b742337d4.png)|
 |:--:|
 |_Figure 3.2: StrokeChange App displays Regression Metrics for the Top Detected Eye and Mouth regions_|
