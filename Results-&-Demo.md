@@ -6,7 +6,9 @@
 |_Figure 1.1: Github repository_|
 
 1.2. Clone the repository from main branch https://github.com/soujanyanayak/StrokeChange.git
+
 1.3. Launch the project in Android Studio from  StrokeChange/application/StrokeChange, which consists of build.gradle file.
+
 1.4. Connect android phone and execute on the android device.
 
 # 2 Code Description
