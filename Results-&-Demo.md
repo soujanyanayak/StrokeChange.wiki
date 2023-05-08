@@ -5,11 +5,11 @@
 |:--:|
 |_Figure 1.1: Github repository_|
 
-1.2. Clone the repository from main branch https://github.com/soujanyanayak/StrokeChange.git
+1.2 Clone the repository from main branch https://github.com/soujanyanayak/StrokeChange.git
 
-1.3. Launch the project in Android Studio from  StrokeChange/application/StrokeChange, which consists of build.gradle file.
+1.3 Launch the project in Android Studio from  StrokeChange/application/StrokeChange, which consists of build.gradle file.
 
-1.4. Connect android phone and execute on the android device.
+1.4 Connect android phone and execute on the android device.
 
 # 2 Code Description
 The StrokeChange project has been organized into multiple packages- objectdetection, regression, database and operations.
@@ -30,6 +30,7 @@ The operations package  contains an ‘Action’ class that performs the action 
 
 # 3 Testing
 1. Launch the application by clicking on StrokeChange icon.
+
 2. On Home screen, user can capture image by clicking on the take a photo button.
 
 |![image](https://user-images.githubusercontent.com/24238837/236737493-8c3c0e4a-a804-4992-93c9-403923e1bdbd.png)|
